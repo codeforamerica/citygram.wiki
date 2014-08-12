@@ -1,7 +1,10 @@
+Meeting 12 Aug 2014
+Attendees: Danny, Tiffany
+
 “This is how you can make open data meaningful. (Brought to you by Citygram!)”
 
 
-### GOALS: 
+### GOALS OF WORKSHOP: 
 * **advocate** for the need to make open data valuable to people
 * **share** how it can be possible in the context of Citygram
 * **develop** a curriculum that can serve as a part of the Citygram onboarding process later on
