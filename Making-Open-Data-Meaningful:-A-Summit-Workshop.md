@@ -8,7 +8,7 @@ Meeting 12 Aug 2014  //  Attendees: Danny, Tiffany
 * **share** how it can be possible in the context of Citygram
 * **develop** a curriculum that can serve as a part of the Citygram onboarding process later on
 * **offer** low-barrier opportunities for participation and involvement
-* **present** a deeper, richer dive into data that can’t be included in Charlotte + Lexington’s 5-min presentations on stage.
+* **present** a deeper, richer dive into data that can’t be included in Charlotte + Lexington’s 5-min presentations onstage.
 
 
 ### STRUCTURE OF WORKSHOP: a ~1.5 hr interactive demo session.
@@ -20,4 +20,4 @@ Meeting 12 Aug 2014  //  Attendees: Danny, Tiffany
 * hands-on non-coding activity, i.e. give teams different / interesting data sets, and have them massage the data into human messages. (i.e. Socrata does SFdata.gov. We can see if there are any fun topics / data feeds lined up to be released. Later we can add to Citygram SF. Then people can walk away having contributed something.)
 
 
-> “Getting notifications from Citygram is like watching a github repo, where the repo is the codebase the city.” -a nice quote from Alex.
+> “Getting notifications from Citygram is like watching a github repo, where the repo is the codebase of the city.” -a nice quote from Alex.
