@@ -1,5 +1,4 @@
-Meeting 12 Aug 2014
-Attendees: Danny, Tiffany
+Meeting 12 Aug 2014  //  Attendees: Danny, Tiffany
 
 “This is how you can make open data meaningful. (Brought to you by Citygram!)”
 
