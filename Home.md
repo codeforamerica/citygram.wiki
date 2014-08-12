@@ -7,5 +7,5 @@ Welcome to the Citygram wiki!
 * April 2014 - Exploratory user research in Charlotte
 
 
-Here are some other notes:
-* [2014-08-12 - Making Open Data Meaningful Workshop notes](wiki/Open-Data-Workshop)
+**Other notes:**
+* [2014-08-12 - Making Open Data Meaningful Workshop notes](wiki/Making-Open-Data-Meaningful:-A-Summit-Workshop)
