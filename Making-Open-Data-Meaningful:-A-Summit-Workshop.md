@@ -13,7 +13,8 @@ Meeting 12 Aug 2014  //  Attendees: Danny, Tiffany
 
 ### STRUCTURE OF WORKSHOP: a ~1.5 hr interactive demo session.
 * intro: problem statement of open data
-* what is Citygram, how does it work
+* what is Citygram, how does it work (brief, assume most folks have heard our 5 min lightning talk)
+* WHY one should do this.
 * step through the process of what it’s like to use the ETL tools that we’ve built to connect, transform, and serve it up as an example of geoJSON that Citygram can consume.
 * collaboration / ecosystem: what cities are involved, what open data portals are involved, how, etc. (i.e. Partner with Jim van Fleet, Code for Charlotte to show what is possible from the brigade side?)
 * The importance of templating in natural language for what the notification is about. What bits of this data are meaningful? How can we provide context to citizens? Semantic meaning.
