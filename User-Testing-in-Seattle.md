@@ -43,11 +43,34 @@
 * "Yes, I was able to change the radius to avoid getting Cal Anderson in my range. Unfortunately that means that I had to lose all of Pike/Pine." -Liz Rush
 * "Very helpful!  Though, as you probably can imagine, custom lines would make more sense. Perfect circles make it harder to avoid areas that are not related to my neighborhood at all or would include calls and information not interesting.  An alternative would be to allow people to subscribe based on more agreed upon boundaries. e.g. neighborhoods in NextDoor." -Sid Burgess
 
-**Week 2 Takeaways: 
-* People found the radius feature helpful, yay. Some desired further customization - we should provide option for drawing own area.
-* AHH. Too many 911 police texts! Needed to filter and adjust these. police incidents (and emergency notifications in general) are a very tricky area. Lack of context and delay (4hrs) in reporting is a challenge to providing high-quality notifications. We added a GO (General Offense #) + time frame of incident, which helped add some context.**
+**Week 2 Takeaways: **
+*** People found the radius feature helpful, yay. Some desired further customization - we should provide option for drawing own area.**
+*** AHH. Too many 911 police texts! Needed to filter and adjust these. police incidents (and emergency notifications in general) are a very tricky area. Lack of context and delay (4hrs) in reporting is a challenge to providing high-quality notifications. We added a GO (General Offense #) + time frame of incident, which helped add some context.**
 
 ***
 
 ### Week 3 Findings
 
+#### How was your experience this week?
+* generally, folks received fewer texts and no 2am texts.
+
+#### Were the links helpful?
+* "I did click on the link in one of them.  It was to a full incident report for a fire.  It was cool, and I would have loved to been able to see it on a map or something once I was there." -Amy Voros
+* "Yes, the links provided much more detail from the authoritative source." -Jim Levy
+* "Didn't click the links until just now. The info on the web pages is not helpful." -Tim Ganter
+
+#### If you weren't a part of the research study, would you continue using Citygram?
+* "I would if it continued to improve on providing context. But I wouldn't continue using it in its current state." -Thomas Wu
+* "Maybe. If I continue to want the information and there is a balance between useful and annoyance." -Jim Levy
+* "Yes - it is interesting to see this side of my neighborhood." -Caine
+* "Maybe. I mostly want email and webhooks, though." -Seth Vincent
+* "Yes, I think I would.  I don't know for how long.  But for now it would be interesting to receive information about what's happening in my neighborhood." -Janet Duecy
+
+#### When subscribing to different topics, has the area you selected changed?
+* mostly yes. it is useful to be able to select a different radius for each topic. however, it is initially very annoying to not be able to sign up for more than one topic. perhaps we can provide both options.
+
+**Week 3 Takeaways: **
+*** people want email digest!**
+*** hours they want to receive the texts**
+
+***
