@@ -43,9 +43,7 @@
 * "Yes, I was able to change the radius to avoid getting Cal Anderson in my range. Unfortunately that means that I had to lose all of Pike/Pine." -Liz Rush
 * "Very helpful!  Though, as you probably can imagine, custom lines would make more sense. Perfect circles make it harder to avoid areas that are not related to my neighborhood at all or would include calls and information not interesting.  An alternative would be to allow people to subscribe based on more agreed upon boundaries. e.g. neighborhoods in NextDoor." -Sid Burgess
 
-**Week 2 Takeaways: **
-*** People found the radius feature helpful, yay. Some desired further customization - we should provide option for drawing own area.**
-*** AHH. Too many 911 police texts! Needed to filter and adjust these. police incidents (and emergency notifications in general) are a very tricky area. Lack of context and delay (4hrs) in reporting is a challenge to providing high-quality notifications. We added a GO (General Offense #) + time frame of incident, which helped add some context.**
+**Week 2 Takeaways: People found the radius feature helpful, yay. Some desired further customization - we should provide option for drawing own area. Too many 911 police texts! Needed to filter and adjust these. police incidents (and emergency notifications in general) are a very tricky area. Lack of context and delay (4hrs) in reporting is a challenge to providing high-quality notifications. We added a GO (General Offense #) + time frame of incident, which helped add some context.**
 
 ***
 
@@ -69,8 +67,6 @@
 #### When subscribing to different topics, has the area you selected changed?
 * mostly yes. it is useful to be able to select a different radius for each topic. however, it is initially very annoying to not be able to sign up for more than one topic. perhaps we can provide both options.
 
-**Week 3 Takeaways: **
-*** people want email digest!**
-*** hours they want to receive the texts**
+**Week 3 Takeaways:**
 
 ***
