@@ -12,3 +12,14 @@
 * 7/9 people signed up with their home address
 * 1/9 people signed up with their work address
 * 1/9 person signed up for their council district (legislative aide)
+
+#### Email or SMS notification method?
+* 4/9 selected email 
+* 5/9 selected SMS
+* On why she chose email: "I am not sure how many message will come and I would like to keep them all in the same place." –Jamie Giles
+
+#### The initial signup process
+* "Wish I knew what information I would be receiving **(addresses, names, etc.)**" –Mac Glidewell
+* "**Will the text message with the code enforcement say if it is valid or not.** I can see homeowners becoming made if their neighbors gets text about their property if it is not valid. Especially land lords." –Jamie Giles
+
+**Week 1 Takeaways: people want to know what's going on around them and test out their hypotheses about neighborhood activity. About equal interest in the 2 different notification methods. Folks who chose email, wanted to get all these updates in one place. Feedback confirms need for topic definitions.**
