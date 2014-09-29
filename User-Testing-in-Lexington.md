@@ -23,3 +23,10 @@
 * "**Will the text message with the code enforcement say if it is valid or not.** I can see homeowners becoming made if their neighbors gets text about their property if it is not valid. Especially land lords." –Jamie Giles
 
 **Week 1 Takeaways: people want to know what's going on around them and test out their hypotheses about neighborhood activity. About equal interest in the 2 different notification methods. Folks who chose email, wanted to get all these updates in one place. Feedback confirms need for topic definitions.**
+
+***
+
+
+## Week 2 Findings
+
+#### How was their experience after one week?
