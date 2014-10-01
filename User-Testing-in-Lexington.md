@@ -45,4 +45,4 @@
 * "Better defined what was included. Examples would be helpful." –Sarah Barrett
 * "What the text message will say. And how much info the email will provide." –Jamie Giles
 
-**Week 2 Takeaways: Would be nice to link to notification on a map. People needed more context for code ordinances and for building permits contexts (who's responsible, what's the category mean?) Make it more obvious that users can click on map markers to view a sample notification. There's demand for drawing custom address polygons. **
+**Week 2 Takeaways: Would be nice to link to notification on a map. People needed more context for code ordinances and for building permits contexts (who's responsible, what's the category mean?) Make it more obvious that users can click on map markers to view a sample notification. There's demand for drawing custom address polygons.**
