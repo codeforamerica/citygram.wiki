@@ -30,3 +30,22 @@
 ## Week 2 Findings
 
 #### How was their experience after one week?
+* "It would have been nice to have a link to a definition of what the code violation was. Maybe a link straight to the ordinance in question." –Nick Kilby
+* "If possible it would be nice to see a map with each text." –Mac Glidewell
+* "The estimated number of text messages was off by a factor of 1000%. From the 1-mile radius zone I was anticipating 20 and only got 1 notification." –Russ Sitter
+
+#### Did you receive any notifications that were valuable?
+* "I thought that the code complaints were of value, but I would have liked to receive a text when the case was closed also. I would prefer to see the progress of the complaint and the actions taken." –Meghan Houbolt
+* "Well, I know from this that a building permit application was submitted for 111 W Vine St - a location within 1/4mi of my apartment - for <=$1.5 million. But I don't know what a Mechanical Comm. is. It'd be nice to know who or what entity submitted the application. I also don't really know where 111 W Vine St is. I have an idea, but it'd be nice if there were a link in the digest to take me to that location on a map.
+
+..there's no links to the actual building permit, no indication of who filed, and I don't know what the categories of building permits mean. It's just not super-useful except that it tells me something happened. If I could be guided through Citygram to more information, I'd definitely use it, but I didn't see that." –Ryan Matthew Cooper
+
+#### What additional info would've helped you decide on topics to sign up for?
+* "Maybe suggest to people why they should care about building permits and foreclosures." –Mac Glidewell
+* "Better defined what was included. Examples would be helpful." –Sarah Barrett
+* "What the text message will say. And how much info the email will provide." –Jamie Giles
+
+**Week 2 Takeaways:
+* Would be nice to link to notification on a map. 
+* People needed more context for code ordinances and for building permits contexts (who's responsible, what's the category mean?) 
+* Make it more obvious that users can click on map markers to view a sample notification**
