@@ -38,7 +38,7 @@
 * "I thought that the code complaints were of value, but I would have liked to receive a text when the case was closed also. I would prefer to see the progress of the complaint and the actions taken." –Meghan Houbolt
 * "Well, I know from this that a building permit application was submitted for 111 W Vine St - a location within 1/4mi of my apartment - for <=$1.5 million. But I don't know what a Mechanical Comm. is. It'd be nice to know who or what entity submitted the application. I also don't really know where 111 W Vine St is. I have an idea, but it'd be nice if there were a link in the digest to take me to that location on a map.
 
-..there's no links to the actual building permit, no indication of who filed, and I don't know what the categories of building permits mean. It's just not super-useful except that it tells me something happened. If I could be guided through Citygram to more information, I'd definitely use it, but I didn't see that." –Ryan Matthew Cooper
+* ..there's no links to the actual building permit, no indication of who filed, and I don't know what the categories of building permits mean. It's just not super-useful except that it tells me something happened. If I could be guided through Citygram to more information, I'd definitely use it, but I didn't see that." –Ryan Matthew Cooper
 
 #### What additional info would've helped you decide on topics to sign up for?
 * "Maybe suggest to people why they should care about building permits and foreclosures." –Mac Glidewell
