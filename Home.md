@@ -4,8 +4,8 @@ Welcome to the Citygram wiki!
 
 * [September 2014](wiki/User-Testing-in-Lexington) - Longitudinal 3-week user experience testing in Lexington
 * [August 2014](wiki/User-Testing-in-Seattle) - Longitudinal 3-week user experience testing in Seattle
-* [July 2014](wiki/Usability-in-Charlotte) - Short usability testing of sign-up process in Charlotte
-* [April 2014](bit.ly/charlotteaprilresearch) - Exploratory user research in Charlotte
+* [July 2014](wiki/Usability-in-Charlotte) - Short 1-hr usability tests of sign-up process in Charlotte
+* [April 2014](www.bit.ly/charlotteaprilresearch) - Exploratory user research in Charlotte
 
 
 **Other notes:**
