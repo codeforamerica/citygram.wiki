@@ -1,1 +1,0 @@
-[Summary of findings here!](bit.ly/charlotteaprilresearch)
