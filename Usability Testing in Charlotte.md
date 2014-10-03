@@ -1,4 +1,3 @@
-
 ## July 2014: Usability Testing in Charlotte
 
 ### GOAL: to test the user experience of Citygram's Sign-Up Process. 
