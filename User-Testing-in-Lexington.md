@@ -66,10 +66,10 @@
 * Frequency estimate should be more prominent. Most participants didn't notice the estimate until the interview. 
 * Re-center map on new address inputs.
 * Darken light grey fonts and increase frequency estimate font size for older user base.
+* Link to address on a map so it's easier to visualize location. Most don't know locations by street address.
 
 #### Notification message improvements:
 * Provide link to actual building permit or code violation complaint. "Link to find out more".
-* Link to address on a map so it's easier to visualize location. Most don't know locations by street address.
 * Provide additional context to explain ordinances and jargon-y building permit categories.
 * Consider taking out "Case ID #" not important for folks to know. Would rather have additional context.
 * Is it necessary to notify folks when code complaints are filed as "Invalid"?
