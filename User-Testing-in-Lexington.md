@@ -1,4 +1,4 @@
-## Week 1 Findings:
+## Week 1 Findings
 
 #### Topics: why did people sign up for the ones they did?
 * 7/9 people signed up for code complaints
@@ -52,4 +52,10 @@
 
 ## Week 3 Interview Findings
 
-#### What are the most requested dataset topics to include next?
+#### What are the most requested datasets to include next?
+* Council meetings that pertain to your selected Citygram region
+* Restaurant openings
+* Sex offenders 
+* Street closures
+* Leaf collection pickup schedule
+* Waste management holiday schedule and rescheduled pickups
