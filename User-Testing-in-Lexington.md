@@ -59,3 +59,22 @@
 * Street closures
 * Leaf collection pickup schedule
 * Waste management holiday schedule and rescheduled pickups
+
+#### Priority UX improvements:
+* Change either blue dots or blue address radius. "Blue dots are confusingly styled the same as the radius circle." –Ryan
+* Default display a notification tooltip on the map upon address selection. Most participants didn't realize the blue dots were clickable to view a sample message.
+* Frequency estimate should be more prominent. Most participants didn't notice the estimate until the interview. 
+* Darken light grey fonts and increase frequency estimate font size for older user base.
+
+#### Notification message improvements:
+* Provide link to actual building permit or code violation complaint. "Link to find out more".
+* Link to address on a map so it's easier to visualize location. Most don't know locations by street address.
+* Provide additional context to explain ordinances and jargon-y building permit categories.
+* Consider taking out "Case ID #" not important for folks to know. Would rather have additional context.
+* Is it necessary to notify folks when code complaints are filed as "Invalid"?
+
+#### Email or SMS?
+Participants who wanted to see get info pushed out to them, and ensure that they see the notifications, selected SMS. Folks who preferred the ability to view the information when convenient, chose email. These folks preferred to keep text messages for personal and more urgent use cases. 
+
+#### Future notification methods?
+Notification feed with corresponding map for folks to visit when they are curious. 
