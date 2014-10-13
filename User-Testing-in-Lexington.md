@@ -67,6 +67,7 @@
 * Re-center map on new address inputs.
 * Darken light grey fonts and increase frequency estimate font size for older user base.
 * Link to address on a map so it's easier to visualize location. Most don't know locations by street address.
+* Change cityscape filter to Wildcats blue ;)
 
 #### Notification message improvements:
 * Provide link to actual building permit or code violation complaint. "Link to find out more".
