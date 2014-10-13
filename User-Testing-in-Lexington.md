@@ -63,7 +63,6 @@
 #### Priority UX improvements:
 * Change either blue dots or blue address radius. "Blue dots are confusingly styled the same as the radius circle." –Ryan
 * Default display a notification tooltip on the map upon address selection. Most participants didn't realize the blue dots were clickable to view a sample message.
-* Frequency estimate should be more prominent. Most participants didn't notice the estimate until the interview. 
 * Re-center map on new address inputs.
 * **[DONE]** Darken light grey fonts and increase frequency estimate font size for older user base.
 * Link to address on a map so it's easier to visualize location. Most don't know locations by street address.
