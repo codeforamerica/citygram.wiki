@@ -38,7 +38,7 @@ This includes any data a department manages, however they manage it. This can in
 
 ### Connector
 
-The connector is what pulls data from the open data portal and converts it to Citygram-compliant geojson. What follows in an example of a connector written as a Sinatra (Ruby) application that connects to San Francisco's open data portal (a Socrata database) and will be deployed on Heroku. In this example, we'll be making a connector for _SF mobile food facility permits_. (See more examples of connectors [on GitHub](https://github.com/citygram/citygram-services/tree/master/lib/spy_glass/registry).)
+The connector is what pulls data from the open data portal and converts it to Citygram-compliant geojson. What follows in an example of a connector written as a Sinatra (Ruby) application that connects to San Francisco's open data portal (a Socrata database) and will be deployed on Heroku. In this example, we'll be making a connector for _SF mobile food facility permits_.
 
 First, identify **which dataset** you'd like to build the connector for. The key is to make sure the dataset has columns for latitude and longitude, a timestamp, and a decent about of contextual data. A real bonus is a URL to find out more information about the specific event. Identify all information that may be useful for a resident to know. In our case, the data contains a link to a PDF of the schedule for that food truck that includes where they're going to be and when, which is useful information.
 
@@ -214,7 +214,7 @@ get '/mobile-food-facility-permits' do
   JSON.pretty_generate('type' => 'FeatureCollection', 'features' => features)
 end
 ```
-- **Boom! We just created a Connector.** You can see more examples [on GitHub](https://github.com/citygram/citygram-services/tree/master/lib/spy_glass/registry).
+- **Boom! We just created a Connector.**
 - The geojson we created is _Citygram-compliant_ with the following fields:
 - - An 'id' field at the top-level of the feature that is unique to the event. This exists to prevent duplication.
 - - A 'title' property that merges fields to create a message to send out as the notification.
