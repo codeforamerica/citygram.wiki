@@ -62,7 +62,7 @@ $ touch Gemfile app.rb config.ru .gitignore Procfile
 
 - Set up the app for deployment on Heroku. Open `config.ru` and add the following:
 
-```
+```ruby
 require './app'
 run Sinatra::Application
 ```
@@ -74,7 +74,7 @@ web: bundle exec rackup -p $PORT
 
 - Open `Gemfile` and type the following to declare dependencies:
 
-```
+```ruby
 source 'https://rubygems.org'
 
 gem 'faraday'
@@ -90,7 +90,7 @@ In our case, Sinatra is being used as our web framework and Faraday is our HTTP 
 
 - Open `app.rb`, require the dependencies, and define a route. The route should be the name of the file.
 
-```
+```ruby
 require 'faraday'
 require 'sinatra'
 
@@ -100,7 +100,7 @@ get '/mobile-food-facility-permits' do
 - In order to make this route successful, we need to get the URL for the Socrata endpoint for the dataset. On the data portal itself, go to your dataset. Click Export. The URL can be found at API Access Endpoint.
 - In our router in `app.rb`, let's add the following:
 
-```
+```ruby
 require 'faraday'
 require 'sinatra'
 
@@ -114,7 +114,7 @@ get '/mobile-food-facility-permits' do
 - On the data portal itself, click the info button next to the header for the timestamp column. Sometimes the actual dataset header is different than the human-readable name dispayed.
 - In our router in `app.rb`, let's add the following to tell Socrata to give us the data by Date Approved (the actual dataset header for this column is 'approved') in descending order. Let's also give it a limit of 100 records returned:
 
-```
+```ruby
 require 'faraday'
 require 'sinatra'
 
@@ -129,7 +129,7 @@ get '/mobile-food-facility-permits' do
 - We still need to give the endpoint a **query**. One important piece of information in the Mobile Food Facility Permits dataset is its status: we only want permits that have status APPROVED. We also want to make sure we keep out any data that doesn't have a unique ID, a latitude, or a longitude, and we want to only pull in data from the last seven days.
 - In our router in `app.rb`, let's add the following:
 
-```
+```ruby
 require 'faraday'
 require 'sinatra'
 
@@ -151,7 +151,7 @@ get '/mobile-food-facility-permits' do
 - Also keeep in mind that your field names may be different.
 - Using Faraday, we can have our router connect to Socrata. In `app.rb`:
 
-```
+```ruby
 require 'faraday'
 require 'sinatra'
 
@@ -174,7 +174,7 @@ get '/mobile-food-facility-permits' do
 - You can check if the query worked in your browser. (Danny, how?)
 - `collection.get` is making an HTTP request to Socrata, and `response` is the response object. Socrata returns an array, which we can convert to a Ruby array. Then we can loop over it and create our Citygram-compliant geojson (first by creating an array of Ruby hashes, then converting it to JSON). In `app.rb`:
 
-```
+```ruby
 require 'faraday'
 require 'sinatra'
 
