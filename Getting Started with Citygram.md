@@ -22,18 +22,6 @@ The Citygram application takes user input and stores for each user a) what datas
 
 Every ten minutes, when Citygram calls to the Connector layer and pulls down new events (as described above), it also runs a spatial query: using the _subscription_ geometries (areas), it identifies the _events_ that fall inside that area. For each _event_ that's in the _subscription_ area, Citygram uses the information about the user's preferences stored in the _subscription_ and notifies them in the medium they selected (SMS, email, or webhook).
 
-### Department Data
-
-This includes any data a department manages, however they manage it. This can include 311 calls, code enforcement violations, traffic incidents, land use permits, and anything else that is stored in a tabular or machine-readable way. Geographic data is definitely applicable here as well.
-
-### Open Data Portal
-
-**This is where the magic starts.** The ideal environment to utilize Citygram is one in which the city is using an open data portal (like Socrata or CKAN) to publish data to the public. The whole application is connected 
-
-### Connector
-
-### Citygram
-
 ## How To Run It
 
 ### Connector
@@ -317,8 +305,3 @@ end
 $ heroku create sf-mobile-food
 $ git push heroku master && heroku open
 ```
-
-
-
-
-### Citygram
