@@ -212,9 +212,9 @@ end
   - An 'id' field at the top-level of the feature that is unique to the event. This exists to prevent duplication.
   - A 'title' property that merges fields to create a message to send out as the notification.
 - So let's make our **'title'** field more verbose. Some examples of good titles from other datasets:
-  - _There's been a [CASE_GROUP] code violation near you at [ADDRESS]. Its status is [STATUS], and you can find out more at [URL].
+  - _There's been a [CASE_GROUP] code violation near you at [ADDRESS]. Its status is [STATUS], and you can find out more at [URL]._
   - _[APPLICANT_NAME] has applied for a commercial electrical permit at [ADDRESS]. Find out more at URL]._
-  - _A code complaint has been opened or updated near you at [ADDRESS]. Its status is [STATUS] & its case number is [CASE_NUMBER].
+  - _A code complaint has been opened or updated near you at [ADDRESS]. Its status is [STATUS] & its case number is [CASE_NUMBER]._
 - The JSON object for the food facility permit from data.sfgov.org looks like this:
 
 ```
