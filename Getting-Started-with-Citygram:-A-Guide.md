@@ -8,7 +8,7 @@
 
 Citygram is actually made up of **several different pieces**, each of which has a role in making the application work. We will walk through them one-by-one.
 
-[Screenshot of architecture]
+![citygram architecture](https://github.com/codeforamerica/citygram/blob/master/images/citygram_architecture.png)
 
 ### Overview
 
