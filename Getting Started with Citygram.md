@@ -274,7 +274,7 @@ get '/mobile-food-facility-permits' do
   
   features = collection.map do |record|
   title = TITLE<<-oneline
-    A mobile food facility permit (# record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
+    A mobile food facility permit (number record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
   TITLE
   {
     'id' => record['objectid']
