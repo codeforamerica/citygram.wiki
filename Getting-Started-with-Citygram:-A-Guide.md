@@ -223,6 +223,91 @@ end
 - The geojson we created is _Citygram-compliant_ with the following fields:
   - An 'id' field at the top-level of the feature that is unique to the event. This exists to prevent duplication.
   - A 'title' property that merges fields to create a message to send out as the notification.
+- So let's make our **'title'** field more verbose. Some examples of good titles from other datasets:
+  - _There's been a [CASE_GROUP] code violation near you at [ADDRESS]. Its status is [STATUS], and you can find out more at [URL].
+  - _[APPLICANT_NAME] has applied for a commercial electrical permit at [ADDRESS]. Find out more at URL]._
+  - _A code complaint has been opened or updated near you at [ADDRESS]. Its status is [STATUS] & its case number is [CASE_NUMBER].
+- The JSON object for the food facility permit from data.sfgov.org looks like this:
+
+```
+{
+  "location" : {
+    "needs_recoding" : false,
+    "longitude" : "-122.398658184594",
+    "latitude" : "37.7901490874965"
+  },
+  "status" : "APPROVED",
+  "expirationdate" : "2015-03-15T00:00:00",
+  "permit" : "14MFF-0102",
+  "block" : "3708",
+  "received" : "Jun  2 2014 12:23PM",
+  "facilitytype" : "Truck",
+  "blocklot" : "3708055",
+  "locationdescription" : "01ST ST: STEVENSON ST to JESSIE ST (21 - 56)",
+  "cnn" : "101000",
+  "priorpermit" : "0",
+  "approved" : "2014-06-02T15:32:00",
+  "schedule" : "http://bsm.sfdpw.org/PermitsTracker/reports/report.aspx?title=schedule&report=rptSchedule&params=permit=14MFF-0102&ExportPDF=1&Filename=14MFF-0102_schedule.pdf",
+  "address" : "50 01ST ST",
+  "applicant" : "Cupkates Bakery, LLC",
+  "lot" : "055",
+  "fooditems" : "Cupcakes",
+  "longitude" : "-122.398658184604",
+  "latitude" : "37.7901490737255",
+  "objectid" : "546631",
+  "y" : "2115738.283",
+  "x" : "6013063.33"
+}
+```
+
+- Based on the info available to us, ours will say, "A mobile food facility permit (# [permit]) has been approved for a [facilitytype] serving [fooditems] at [address]. The applicant is [applicant]. Find more schedule information here: [schedule]."
+- Let's add this to our router at `app.rb`:
+
+```ruby
+require 'faraday'
+require 'sinatra'
+
+get '/mobile-food-facility-permits' do
+  url = URI('https://data.sfgov.org/resource/rqzj-sfat.json')
+  url.query = Faraday::Utils.build_query(
+    '$order' => 'approved DESC',
+    '$limit' => 100,
+    '$where' => "status = 'APPROVED'"+
+                " AND objectid IS NOT NULL"+
+                " AND latitude IS NOT NULL"+
+                " AND longitude IS NOT NULL"+
+                " AND approved > '#{(DateTime.now - 7).iso8601}'"
+  )
+  
+  connection = Faraday.new(url: url.to_s)
+  response = connection.get
+  
+  collection = JSON.parse(response.body)
+  
+  features = collection.map do |record|
+  title = TITLE<<-oneline
+    A mobile food facility permit (# record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
+  TITLE
+  {
+    'id' => record['objectid']
+    'type' => 'Feature',
+    'properties' => record.merge('title' => title),
+    'geometry' => {
+      'type' => 'Point',
+      'coordinates' => [
+        record['longitude'].to_f
+        record['latitude'].to_f
+      ]
+    }
+  }
+  end
+  
+  content_type :json
+  JSON.pretty_generate('type' => 'FeatureCollection', 'features' => features)
+end
+```
+
+- Now our connector has a human-readable message that will be useful for subscribers.
 
 #### Deploy
 
