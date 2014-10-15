@@ -48,7 +48,7 @@ First, identify **which dataset** you'd like to build the connector for. The key
 - Install bundler: In the command line, type:
 
 ```
-gem install bundler
+$ gem install bundler
 ```
 
 - Set up the bones of the application. In the command line, type:
@@ -66,6 +66,7 @@ $ touch Gemfile app.rb config.ru .gitignore Procfile
 require './app'
 run Sinatra::Application
 ```
+
 - Open `Procfile` and add the following:
 
 ```
@@ -83,7 +84,11 @@ gem 'sinatra'
 
 In our case, Sinatra is being used as our web framework and Faraday is our HTTP client.
 
-- On the command line, type the following to install these gems: `bundle install`
+- On the command line, type the following to install these gems:
+
+```
+$ bundle install
+```
 
 #### Develop
 
@@ -216,8 +221,8 @@ end
 ```
 - **Boom! We just created a Connector.**
 - The geojson we created is _Citygram-compliant_ with the following fields:
-- - An 'id' field at the top-level of the feature that is unique to the event. This exists to prevent duplication.
-- - A 'title' property that merges fields to create a message to send out as the notification.
+  - An 'id' field at the top-level of the feature that is unique to the event. This exists to prevent duplication.
+  - A 'title' property that merges fields to create a message to send out as the notification.
 
 #### Deploy
 
