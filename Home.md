@@ -1,7 +1,7 @@
 Welcome to the Citygram wiki!
 
 **Documentation: [How to Get Started with Citygram](wiki/Getting-Started-with-Citygram)**
-Includes introduction, how it works, and how to run it.
+* Includes introduction, how it works, and how to run it.
 
 
 **An overview of the user research we've conducted so far to help inform the design and development of Citygram.**
