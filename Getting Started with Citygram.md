@@ -298,6 +298,16 @@ end
 
 - Now our connector has a human-readable message that will be useful for subscribers.
 
+#### Local Testing
+
+- In the command line, we can run a webserver to test our connector
+
+```
+ruby app.rb
+```
+
+- visit http://localhost:4567 to see the results!
+
 #### Deploy
 
 - In the command line, we can deploy to Heroku with the following:
