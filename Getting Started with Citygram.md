@@ -306,7 +306,7 @@ end
 ruby app.rb
 ```
 
-- visit http://localhost:4567 to see the results!
+- visit [http://localhost:4567/mobile-food-facility-permits](/mobile-food-facility-permits) to see the results!
 
 #### Deploy
 
