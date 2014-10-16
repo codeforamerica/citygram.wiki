@@ -273,21 +273,22 @@ get '/mobile-food-facility-permits' do
   collection = JSON.parse(response.body)
   
   features = collection.map do |record|
-  title = TITLE<<-oneline
-    A mobile food facility permit (number record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
-  TITLE
-  {
-    'id' => record['objectid']
-    'type' => 'Feature',
-    'properties' => record.merge('title' => title),
-    'geometry' => {
-      'type' => 'Point',
-      'coordinates' => [
-        record['longitude'].to_f
-        record['latitude'].to_f
-      ]
+    title = <<-TITLE
+      A mobile food facility permit (number record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
+    TITLE
+
+    {
+      'id' => record['objectid']
+      'type' => 'Feature',
+      'properties' => record.merge('title' => title),
+      'geometry' => {
+        'type' => 'Point',
+        'coordinates' => [
+          record['longitude'].to_f
+          record['latitude'].to_f
+        ]
+      }
     }
-  }
   end
   
   content_type :json
