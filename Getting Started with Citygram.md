@@ -254,6 +254,7 @@ end
 ```ruby
 require 'faraday'
 require 'sinatra'
+require 'json'
 
 get '/mobile-food-facility-permits' do
   url = URI('https://data.sfgov.org/resource/rqzj-sfat.json')
@@ -266,31 +267,30 @@ get '/mobile-food-facility-permits' do
                 " AND longitude IS NOT NULL"+
                 " AND approved > '#{(DateTime.now - 7).iso8601}'"
   )
-  
+
   connection = Faraday.new(url: url.to_s)
   response = connection.get
-  
-  collection = JSON.parse(response.body)
-  
-  features = collection.map do |record|
-    title = <<-TITLE
-      A mobile food facility permit (number record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
-    TITLE
 
-    {
-      'id' => record['objectid']
-      'type' => 'Feature',
-      'properties' => record.merge('title' => title),
-      'geometry' => {
-        'type' => 'Point',
-        'coordinates' => [
-          record['longitude'].to_f
-          record['latitude'].to_f
-        ]
-      }
+  collection = JSON.parse(response.body)
+
+  features = collection.map do |record|
+  title = <<-TITLE
+    A mobile food facility permit (number record['permit']) has been approved for a record['facilitytype'] serving record['fooditems'] at record['address']. The applicant is record['applicant']. Find more schedule information here: record['schedule'].
+  TITLE
+  {
+    'id' => record['objectid'],
+    'type' => 'Feature',
+    'properties' => record.merge('title' => title),
+    'geometry' => {
+      'type' => 'Point',
+      'coordinates' => [
+        record['longitude'].to_f,
+        record['latitude'].to_f
+      ]
     }
+  }
   end
-  
+
   content_type :json
   JSON.pretty_generate('type' => 'FeatureCollection', 'features' => features)
 end
