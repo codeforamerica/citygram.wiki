@@ -81,7 +81,7 @@ $ bundle install
 #### Develop
 
 
-- Open `app.rb`, require the dependencies, and define a route. The route should be the name of the file.
+- Open `app.rb`, require the dependencies, and define a route. The route should describe the underlying data set, e.g. `/mobile-food-facility-permits`.
 
 ```ruby
 require 'faraday'
