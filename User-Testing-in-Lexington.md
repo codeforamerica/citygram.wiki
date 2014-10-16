@@ -58,7 +58,6 @@
 * Sex offenders 
 * Street closures
 * Leaf collection pickup schedule
-* Waste management holiday schedule and rescheduled pickups
 
 #### Priority UX improvements:
 * Change either blue dots or blue address radius. "Blue dots are confusingly styled the same as the radius circle." –Ryan
