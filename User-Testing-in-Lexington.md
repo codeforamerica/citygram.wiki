@@ -53,7 +53,7 @@
 ## Week 3 Interview Findings
 
 #### What are the most requested datasets to include next?
-* Council meetings that pertain to your selected Citygram region
+* Council meetings that pertain to your selected Citygram region (perhaps public hearing/zone changes is a good place to start).
 * Restaurant openings
 * Sex offenders 
 * Street closures
