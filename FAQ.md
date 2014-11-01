@@ -12,4 +12,4 @@ For each GeoJSON `Feature` in the `FeatureCollection` returned by the adapter, t
 
 > What steps have to be taken to get a adapter working/put in production?
 
-This is left up the developer of the adapter application. Most adapters are currently deployed as free-tier Heroku apps.
+This is left up the developer of the adapter application. Most adapters are currently deployed as free-tier Heroku apps. Once there is a canonical url for the resource, the publisher record can be added to the database.
