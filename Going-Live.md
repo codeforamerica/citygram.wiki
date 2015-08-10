@@ -24,8 +24,7 @@ Publisher.create! do |pub|
 end
 ```
 
-
-There are a few important items there to get right.  I'm including them here in rough order of importance.
+For each dataset you want to publish on Citygram, I'll need one incantation like the above that matches the dataset in question.  There are a few important items there to get right.  I'm including them here in rough order of importance.
 
 ### Tag
 
