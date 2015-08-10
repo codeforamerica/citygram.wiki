@@ -4,7 +4,7 @@
 
 * [How to Get Started with Citygram](wiki/Getting-Started-with-Citygram) - Includes introduction, how it works, and how to run it.
 * [Dataset Best Practices](wiki/Citygram-Dataset-Best-Practices) - Includes FAQ about data requirements for Citygram.  If your data satisfies these questions, you can probably go-live.
-* [Going Live on Citygram] - Describes what the Citygram operational team needs to bring you on the platform
+* [Going Live on Citygram](wiki/Going-Live) - Describes what the Citygram operational team needs to bring you on the platform
 
 ## User Research Overview
 
