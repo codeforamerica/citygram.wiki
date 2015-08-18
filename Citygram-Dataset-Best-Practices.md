@@ -32,6 +32,8 @@ Limits are common, offsets are less so.  You can [browse the examples](https://g
 
 For its initial load, in particular, it's helpful for Citygram to have at least two weeks of back data, as that data is shown to prospective subscribers so that they might judge how active their subscription will be ahead of time.  This can be done by either providing all the data and depending on Citygram to dedupe, or by providing a smaller dataset, and having Citygram process the data without making the dataset available to the public to subscribe.  Let your operator know which of these approaches suit you best as you prepare to go-live.
 
+If you are able to arrange for a "Next-Page" header to be provided in your response, Citygram will follow that header up to ten times.
+
 ###  Do you want different endpoints for different data types or do you just want everything together?
 
 We believe allowing citizens to choose which data streams to receive is the optimal experience.  For this reason, the datasets should specialize in a single type of event.  We are happy to bring many datasets online, whenever they are available, and over any sort of timeline.
