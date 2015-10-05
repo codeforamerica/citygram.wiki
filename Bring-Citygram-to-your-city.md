@@ -12,7 +12,7 @@ The Citygram pull request accomplishes three goals:
 1. Adds a background image suitable for your city.
 1. Gives the Citygram operator information about the dataset you've created in Step 1 needed to bring you online.
 
-More information about this phase is available at [Going Live](https://github.com/codeforamerica/citygram/wiki/Going-Live).  Also, [this pull request](https://github.com/codeforamerica/citygram/pull/165) satisfies the first two requirements, and if you referenced a [gist](http://gist.github.com/) with [this data](https://github.com/codeforamerica/citygram/wiki/Going-Live#adding-your-datasets-to-the-database) for your dataset, that would satisfy the third requirement.
+This [pull request](https://github.com/codeforamerica/citygram/pull/207) satisfies all three requirements, and is an excellent reference for bringing your city online.   More information about this phase is available at [Going Live](https://github.com/codeforamerica/citygram/wiki/Going-Live).  You can reference your own running install of this codebase to verify cities.geojson and the background image have been supplied successfully.   [This data](https://github.com/codeforamerica/citygram/wiki/Going-Live#adding-your-datasets-to-the-database) can help you understand what information to provide in the gist.
 
 ## Celebrate!
 
