@@ -17,6 +17,10 @@ This can include **dataset sparklines**: does this dataset publish 10 events dai
 
 Citygram endpoints are up and down throughout their lives for a variety of reasons.  A general sense of endpoint health, as well as if there are any current outages to track would be a great thing for a city admin to see.
 
+## Feed real time updates vs batch updates
+
+In some cases like Miami's 311 data, the feed does not update in real time, but rather as a chunk. As a result, folks may get a batch of text messages at 6am for multiple alerts which may not be an ideal user experience. You could batch these requests as one "super request" OR it may be better to set a time as to when users should be notified. (Or you can just let folks deal with it on their own through the phone's Do Not Disturb Hours feature.)
+
 ## Dataset requests
 
 Right now this is all managed by Google Form, but if requests were brought inside the app, it would be a positive way to see where the requests were within the city.
