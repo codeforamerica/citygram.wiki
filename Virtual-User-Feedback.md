@@ -6,6 +6,13 @@ Citygram is in eleven cities now, and brought more cities online in 2015 than we
 
 Issue [#239](https://github.com/codeforamerica/citygram/issues/239) goes into this in some detail.
 
+To start, basic statistics could be made public, with a summary table showing (for each city):
+* Number of registered users per day/week/month
+* Number of unsubscribed users per day/week/month
+* Number of notifications pushed to users per day/week/month
+
+This can include **dataset sparklines**: does this dataset publish 10 events daily?  100 events every two weeks?  Some other, irregular pattern?  A sparkline would be useful for users to see, and helpful for admins in knowing whether there's an error (big change in the sparkline) without having an explicit threshold (e.g. 500).
+
 ## Outage reports
 
 Citygram endpoints are up and down throughout their lives for a variety of reasons.  A general sense of endpoint health, as well as if there are any current outages to track would be a great thing for a city admin to see.
@@ -13,7 +20,3 @@ Citygram endpoints are up and down throughout their lives for a variety of reaso
 ## Dataset requests
 
 Right now this is all managed by Google Form, but if requests were brought inside the app, it would be a positive way to see where the requests were within the city.
-
-## Dataset sparklines
-
-Does this dataset publish 10 events daily?  100 events every two weeks?  Some other, irregular pattern?  A sparkline would be helpful in interpreting if an error was occuring without something as explicit as a 500.
