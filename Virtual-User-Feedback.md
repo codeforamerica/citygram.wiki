@@ -4,7 +4,7 @@ Citygram is in eleven cities now, and brought more cities online in 2015 than we
 
 ## Statistics
 
-#239 goes into this in some detail.
+Issue #239 goes into this in some detail.
 
 ## Outage reports
 
