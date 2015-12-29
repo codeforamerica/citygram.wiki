@@ -1,0 +1,19 @@
+# Citygram Cities Feedback
+
+Citygram is in eleven cities now, and brought more cities online in 2015 than were present for launch in 2014.  Now that so many cities are online, it makes sense to examine how Citygram can deepen impact in its host cities, as well as broaden it.  This page is meant to capture brainstormed ideas regarding how best to fix it.
+
+## Statistics
+
+#239 goes into this in some detail.
+
+## Outage reports
+
+Citygram endpoints are up and down throughout their lives for a variety of reasons.  A general sense of endpoint health, as well as if there are any current outages to track would be a great thing for a city admin to see.
+
+## Dataset requests
+
+Right now this is all managed by Google Form, but if requests were brought inside the app, it would be a positive way to see where the requests were within the city.
+
+## Dataset sparklines
+
+Does this dataset publish 10 events daily?  100 events every two weeks?  Some other, irregular pattern?  A sparkline would be helpful in interpreting if an error was occuring without something as explicit as a 500.
