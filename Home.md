@@ -16,5 +16,6 @@ Citygram develop was informed by a year-long process in the City of Charlotte.  
 * [April 2014](http://bit.ly/charlotteaprilresearch) - Exploratory 1-hr contextual user research interviews in Charlotte
 
 **Other notes:**
+* [January 2016](wiki/GeoJSON-Enhancements) - Expansions on top of GeoJSON that Citygram could programatically leverage.
 * [December 2015](wiki/Virtual-User-Feedback) - [unofficial] Wiki-based discussion of desired "City dashboard/admin" experience
 * [2014-08-12 - Making Open Data Meaningful Workshop notes](wiki/Making-Open-Data-Meaningful:-A-Summit-Workshop)
