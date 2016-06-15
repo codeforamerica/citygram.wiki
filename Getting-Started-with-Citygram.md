@@ -141,7 +141,7 @@ get '/mobile-food-facility-permits' do
 ```
 
 - Note the syntax of the dates -- that's part of the SODA API, and is the way Socrata can parse your date connections.
-- Also keeep in mind that your field names may be different.
+- Also keep in mind that your field names may be different.
 - Using Faraday, we can have our router connect to Socrata. In `app.rb`:
 
 ```ruby
